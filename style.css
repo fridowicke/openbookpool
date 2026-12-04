@@ -166,14 +166,13 @@ footer a:hover{color:var(--ink)}
 .receipt-comparison thead :is(th,td){border-top:0;padding-block:9px;font-size:.72rem;letter-spacing:.04em;text-transform:uppercase;color:var(--muted);font-weight:400}
 .receipt-comparison tbody td:not(.us){color:var(--muted)}
 .receipt-comparison .minus td:not(.us){color:#b23a22aa}
-.receipt-comparison .us{background:#1d5c410f;color:var(--ink);font-weight:500;border-top-color:#1d5c4155}
-.receipt-comparison thead .us{color:var(--accent);font-weight:600;border-top:2px solid var(--accent)}
+.receipt-comparison .us{color:var(--ink);font-weight:400}
+.receipt-comparison thead .us{color:var(--accent);font-weight:600}
 .receipt-comparison .minus .us{color:#b23a22}
 .receipt-comparison .you :is(th,td){font-size:1em;font-weight:400;color:var(--ink);border-bottom:0}
 .receipt-comparison .you td:not(.us){color:var(--muted)}
-.receipt-comparison .you .us{font-size:1.15em;font-weight:600;color:var(--accent)}
-.receipt-comparison .gain :is(th,td){border-top:1px solid var(--ink);padding-block:13px}
-.receipt-comparison .gain th{color:var(--accent);font-weight:500}
-.receipt-comparison .gain .us{border-bottom:4px double var(--accent)}
-.receipt-comparison .gain b{color:var(--accent);font-weight:600;font-size:1.15em}
-@media(max-width:440px){.receipt-comparison{font-size:.75rem}.receipt-comparison tbody th{overflow-wrap:anywhere}}
+.receipt-comparison .you .us{font-weight:600;color:var(--accent)}
+.receipt-comparison .gain :is(th,td){border-top:1px solid var(--ink);border-bottom:4px double var(--ink);padding-block:16px}
+.receipt-comparison .gain th{color:var(--accent);font-weight:600}
+.receipt-comparison .gain b{display:inline-block;color:var(--accent);font-weight:700;font-size:1.5em;line-height:1.1;padding:3px 7px;margin-right:-7px;background:#1d5c4126;border-radius:3px 8px 4px 9px;transform:rotate(-1.2deg)}
+@media(max-width:440px){.receipt-comparison{font-size:.75rem}.receipt-comparison :is(th,td){padding-inline:5px}.receipt-comparison thead th{white-space:nowrap;letter-spacing:0}.receipt-comparison .gain b{font-size:1.25em}}
